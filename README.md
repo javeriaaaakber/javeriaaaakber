@@ -15,6 +15,12 @@ I'm currently exploring **RAG**, **AI agents** and **MCP**.
 
 ## Projects
 
+<a href="https://github.com/javeriaaaakber/the-last-witness">
+  <img src="assets/last-witness.svg" width="100%" alt="The Last Witness: a detective game with four AI suspects. A lie is struck out and the line that proves it appears. The right line is in the top 4 for 19 of 20 test questions.">
+</a>
+
+A detective game built on RAG. Each suspect can only search their own files, and the game replays every lie beside the line that proves it. **[See the code](https://github.com/javeriaaaakber/the-last-witness)**
+
 <a href="https://github.com/javeriaaaakber/dialogue-summarization-transformers">
   <img src="assets/dialogue-summarizer.svg" width="100%" alt="Dialogue Summarizer. Key words lift out of a chat and form a short summary. 51.5 ROUGE-1 with BART-large.">
 </a>
